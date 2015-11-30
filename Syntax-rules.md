@@ -14,3 +14,5 @@ The algebra parser parses an expression from the beginning to the end. The first
 **3*(8/x)** will be parsed correctly as **3*(8/x)**
 
 **(3*x)/4+x** will be parsed as **((3*x)/4)+x**
+
+**(4+x*7)-8*9** will be parsed as **(((4+x)*7)-8)*9**
